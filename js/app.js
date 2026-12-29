@@ -4,6 +4,7 @@ add('Hello Gowtham! I am Jarvis, your AI Personal Assistant. Ask me time, date, 
 function reply(raw){const q=raw.toLowerCase().trim();
 if(q.includes('time'))return 'Current time: '+new Date().toLocaleTimeString('en-IN');
 if(q.includes('date')||q.includes('today'))return 'Today is '+new Date().toDateString();
+if(q.includes('my name'))return 'Your name is Gowtham Palaniswamy.';
 if(q.includes('your name')||q.includes('who are you'))return 'I am Jarvis, your AI Personal Assistant created by Gowtham.';
 if(q.includes('hello')||q==='hi'||q.includes('hey'))return 'Hello Gowtham! How can I help you today?';
 if(q.includes('how are you'))return 'I am doing great. How are you?';
